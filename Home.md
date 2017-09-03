@@ -6,7 +6,7 @@ Replace the electronics of the mBot educational robot by an FPGA, so that the ro
 
 ## Materials
 
-* mBot education robot
+* mBot educational robot
 * Icezum Alhambra open FPGA board
 
 ## 2017-Sep-03
