@@ -33,13 +33,13 @@ The components in the "**ground floor**" are: 9v battery for the electronics, 4 
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-05.jpg)
 
-There are 6 wires for connecting the driver and the FPGA:
-* +5v
-* GND
-* Motor 1 Enable (1 makes the motor turn, 0 stops it)
-* Motor 2 Enable
-* Motor 1 direction (It determines the motor rotation: clockwise or anticlockwise)
-* Motor 2 direction
+There are **6 wires** for connecting the driver and the **FPGA**:
+* **+5v**
+* **GND**
+* **Motor 1 Enable** (1 makes the motor turn, 0 stops it)
+* **Motor 2 Enable**
+* **Motor 1 direction** (It determines the motor rotation: clockwise or anticlockwise)
+* **Motor 2 direction**
 
 Now the motors are **working ok**, although they are **moving very fast**. A **PWM circuit** is needed (it will be designed later)
 
