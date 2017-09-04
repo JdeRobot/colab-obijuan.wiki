@@ -1,10 +1,10 @@
 # mBot and FPGA
 
-![](images/fpga-mbot-01.jpg)
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/fpga-mbot-01.jpg)
 
 ## Goal
 
-Replace the electronics of the mBot educational robot by an FPGA, so that the robot can be controlled by digital circuits. Develop all the digital components needed for using the robot in hardware
+Replace the electronics of the **mBot** educational robot by an **FPGA**, so that the robot can be controlled by **digital circuits**. Develop all the digital components needed for using the robot in hardware
 
 ## Materials
 
@@ -21,13 +21,13 @@ Once the drivers has been tested, I've replaced the Edubasica board with my own 
 
 I built a first mbot prototype with the **FPGA + driver board** and tested with this circuit in **Icestudio** (In the [01-Test-motors-sensors.ice](https://github.com/JdeRobot/colab-obijuan/raw/master/icestudio/01-Test-motors-sensors.ice) file):
 
-![](/home/obijuan/develop/jderobot/colab-obijuan/wiki/images/Test-01.png)
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-01.png)
 
 The motors are controlled with **2 buttons**. One is for turning the motors on/off. The other is for changing the direction: back and forward
 
 Playing with the robot i detected **problems with the power supply**. I am not using the lipo battery included with the mbot because I do not have the headers for attaching then. Instead I've **split** the power: **4 AAA batteries for the motors** and **9v battery for the FPGA**
 
-![](images/Test-04.jpg)
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-04.jpg)
 
 Now the motors are **working ok**, although they are **moving very fast**. A **PWM circuit** is needed (it will be designed later)
 
