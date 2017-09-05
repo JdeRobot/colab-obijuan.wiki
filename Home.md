@@ -86,4 +86,4 @@ This test can be seen on the following **youtube video**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/pXAi8JN-Yng/0.jpg)](https://www.youtube.com/watch?v=pXAi8JN-Yng)
 
-What is amazing about this robot is that... **there is NO software** :-)  No libraries. Only a **wired electronic circuit**, inside de FPGA
+What is amazing about this robot is that... **there is NO software** :-)  No libraries. Only a **wired electronic circuit**, inside the FPGA
