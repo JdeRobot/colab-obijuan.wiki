@@ -11,7 +11,7 @@ Replace the electronics of the **mBot** educational robot by an **FPGA**, so tha
 * [mBot](http://store.makeblock.com/product/mbot-robot-kit) educational robot
 * [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) open FPGA board
 
-## 2017-Sep-03
+## Log
 
 ### Testing the motors
 
