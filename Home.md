@@ -25,7 +25,7 @@ I built a first mbot prototype with the **FPGA + driver board** and tested with 
 
 The motors are controlled with **2 buttons**. One is for turning the motors on/off. The other is for changing the direction: back and forward
 
-Playing with the robot i detected **problems with the power supply**. I am not using the lipo battery included with the mbot because I do not have the headers for attaching then. Instead I've **split** the power: **4 AAA batteries for the motors** and **9v battery for the FPGA**
+Playing with the robot I detected **problems with the power supply**. I am not using the lipo battery included with the mbot because I do not have the headers for attaching then. Instead I've **split** the power: **4 AAA batteries for the motors** and **9v battery for the FPGA**
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-04.jpg)
 
