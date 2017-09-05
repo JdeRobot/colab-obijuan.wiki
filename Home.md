@@ -44,3 +44,30 @@ There are **6 wires** for connecting the driver and the **FPGA**:
 Now the motors are **working ok**, although they are **moving very fast**. A **PWM circuit** is needed (it will be designed later)
 
 ### Testing the sensors
+The robot comes with the **line follower v2.2 sensor**, which has 2 IR sensors. I did not find low level information about this sensor (schematics, voltages and so on), so I connected them to the MCore board (the ones that comes with the robot) and measured their outputs with the multimeter. The **IR sensor are digital** and their **output voltage is 5v**  
+
+This board have an **RJ11 header** for connecting to the central board... but it also has 4 holes in line with the signals: GND, VCC, S1 and S2. I soldered a **4-pin header** for an easier connection to the FPGA board:
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-06.jpg)
+
+Now the sensor board can be connected to the FPGA board for the tests. This is the **setting**. The two sensors are connected to **D11** and **D10** respectively, along with the VCC and GND signals
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-07.jpg)
+
+For testing the sensors, the circuit **02-Test-sensors.ice** is used. It connects directly the **IR sensors** to the **LEDs**, for assuring that they can be read from the FPGA
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-02.png)
+
+In this **animation** the test is shown. A piece of **white paper** is used to test the sensor. **Initially** the sensors read **black** (as the distance to the ground is big). When the paper is under one sensor, it **reads 1** and both its **internal blue LED** and the **FPGA green LED** are **turn on**
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-08.gif)
+
+Now it is time to **place the sensors** pointing to the floor, in the front of the robot.
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-09.jpg)
+
+The **caster wheel** is located below
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-10.jpg)
+
+
