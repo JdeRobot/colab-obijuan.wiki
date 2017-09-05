@@ -66,7 +66,7 @@ Now it is time to **place the sensors** in the front of the robot, pointing to t
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-09.jpg)
 
-The **caster wheel** is located below
+The **caster wheel** is located below the sensor board
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-10.jpg)
 
