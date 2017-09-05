@@ -70,4 +70,18 @@ The **caster wheel** is located below
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-10.jpg)
 
+### Testing the line follower robot
 
+Now we have all that is needed to start playing with the **line follower robot**. This is the **path** in the ground, made with **black duck tape**
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-11.jpg)
+
+and this is the initial **icestudio circuit** for testing the robot
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-12.png)
+
+The motors are always set to **move forward**, by wiring to **1** the Motor_DIR pins. The **Left IR sensor** controls the **right motor**, and the **right IR sensor** controls the **left Motor**. That causes the robot to steer left or right trying to keep both sensor inside the black line.
+
+This test can be seen on the following **youtube video**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/pXAi8JN-Yng/0.jpg)](https://www.youtube.com/watch?v=pXAi8JN-Yng)
