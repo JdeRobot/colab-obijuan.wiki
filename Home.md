@@ -62,7 +62,7 @@ In this **animation** the test is shown. A piece of **white paper** is used to t
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-08.gif)
 
-Now it is time to **place the sensors** pointing to the floor, in the front of the robot.
+Now it is time to **place the sensors** in the front of the robot, pointing to the floor.
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-09.jpg)
 
