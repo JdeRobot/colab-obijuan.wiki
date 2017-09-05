@@ -54,7 +54,7 @@ Now the sensor board can be connected to the FPGA board for the tests. This is t
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-07.jpg)
 
-For testing the sensors, the circuit **02-Test-sensors.ice** is used. It connects directly the **IR sensors** to the **LEDs**, for assuring that they can be read from the FPGA
+For testing the sensors, the circuit [02-Test-sensors.ice](https://github.com/JdeRobot/colab-obijuan/raw/master/icestudio/02-Test-sensors.ice) is used. It connects directly the **IR sensors** to the **LEDs**, for assuring that they can be read from the FPGA
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-02.png)
 
