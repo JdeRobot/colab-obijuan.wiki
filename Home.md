@@ -76,7 +76,7 @@ Now we have all that is needed to start playing with the **line follower robot**
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-11.jpg)
 
-and this is the initial **icestudio circuit** for testing the robot
+and this is the initial **icestudio circuit** for testing the robot ([03-Test-line-follower.ice](https://github.com/JdeRobot/colab-obijuan/raw/master/icestudio/03-Test-line-follower.ice))
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-12.png)
 
