@@ -15,7 +15,7 @@ Replace the electronics of the **mBot** educational robot by an **FPGA**, so tha
 
 ### Testing the motors
 
-The mBot motors are DC. I need a driver for controlling them from the FPGA.  The prelimimnary test will be done with the [Edubasica board](http://www.practicasconarduino.com/edubasica/), that has the 293 driver for the motors. It a shield for the Arduino. The Icezum Alhambra board is compatible with arduino
+The mBot motors are DC. I need a driver for controlling them from the FPGA.  The prelimimnary test will be done with the [Edubasica board](http://www.practicasconarduino.com/edubasica/), that has the 293 driver for the motors. It is a shield for the Arduino. The Icezum Alhambra board is compatible with arduino
 
 Once the drivers has been tested, I've replaced the Edubasica board with my own **PCB driver board** (taken from an older robot). It only has the 293 chip and connectors.
 
