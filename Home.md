@@ -104,3 +104,6 @@ In this **video** a demo is shown:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/R4YVKaTDgS4/0.jpg)](https://www.youtube.com/watch?v=R4YVKaTDgS4)
 
+Only **11 values** for the speed have been implemented: from **0** (motor stopped) to **10** (full speed, no pwm signal). The values from 1 to 6 are not enough for starting the mbot motor (for that reason an external torque with the hand is applied). From 7 to 10 is ok
+
+
