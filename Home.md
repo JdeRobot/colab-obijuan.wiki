@@ -1,10 +1,12 @@
-# mBot and FPGA
+# JDERobot-HW: mBot and FPGA
 
 ![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/fpga-mbot-01.jpg)
 
 ## Goal
 
 Replace the electronics of the **mBot** educational robot by an **FPGA**, so that the robot can be controlled by **digital circuits**. Develop all the digital components needed for using the robot in hardware
+
+This is part of the JDERobot-HW project
 
 ## Materials
 
