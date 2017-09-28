@@ -92,3 +92,15 @@ What is amazing about this robot is that... **there is NO software** :-)  No lib
 
 ### PWM unit
 
+The next step is to change the motor's speed by using a hardware **pwm unit**. There are two parameters that should be set: the frequency and the resolution. After some tests, the candidate is a **25Khz unit**, with a resolucion of 11 (Speeds from 0 (stoped) to 10 (maximum)). The frequency is 25Khz so that it  **cannot be listened by humans** (The human range is from 20Hz to 20Khz aprox)
+
+This is the **test circuit 1** for cheking the **PWM unit** with one motor:
+
+![](https://github.com/JdeRobot/colab-obijuan/raw/master/wiki/images/Test-13.png)
+
+Initially the motor is **disable**. When the **SW2 button** is pressed, it is enabled. The current velocity is determined by the **module 11 counter**. It starts from 0 and is increased by one every time the **button SW1** is cliked. When it reaches ten and the button is clicked, it starts from 0 again
+
+In this **video** a demo is shown:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/R4YVKaTDgS4/0.jpg)](https://www.youtube.com/watch?v=R4YVKaTDgS4)
+
