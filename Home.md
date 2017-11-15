@@ -6,7 +6,7 @@
 
 Replace the electronics of the **mBot** educational robot by an **FPGA**, so that the robot can be controlled by **digital circuits**. Develop all the digital components needed for using the robot in hardware
 
-This is part of the JDERobot-HW project
+This is part of the [JDERobot-Kits HW project](http://jderobot.org/JdeRobot-kids)
 
 ## Materials
 
